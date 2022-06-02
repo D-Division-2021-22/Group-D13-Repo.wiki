@@ -54,7 +54,7 @@ Design a automatic jalmura mixing machine which will mix all the food items. Mac
 
 ### 1.4 Identify constraints  
 step1: Prepare a list of design constraints.
-|Sl.no.| Constraints |
+|Sl.no.| Constraints | 
 |------|-------------|
 |1| Dimensions 2 cubic feet |
 |2| Machine should prepare 5 plates minimum at single preparation |
@@ -76,9 +76,9 @@ step1: Prepare a list of design functions.
 |1| Single machine for all the food items |
 |2| Machine should display how much quantity of food item is remaining |
 |3| How much quantity it can prepare in the next round |
-|4| It should take less amount of time to prepare the jalmuri |
+|4| It should take less amount of time to prepare the jalmura |
 |5| Machine should indicate when the components gets over |
 |6| Machine should indicate with a beep after the completion of the process |
 
 ### Problem definition version 1.3:-
-Design a automatic jalmuri mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
+Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
