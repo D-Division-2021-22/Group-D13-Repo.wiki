@@ -82,3 +82,8 @@ step1: Prepare a list of design functions.
 
 ### Problem definition version 1.3:-
 Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
+
+
+##**Activity : 01**
+|Teams| Function from user perspective | Function from designer perspective |
+|-----|--------------------------------|------------------------------------|
