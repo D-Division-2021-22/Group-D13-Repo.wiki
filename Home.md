@@ -1,5 +1,5 @@
 ###  1. Problem definition D13 : 
-###  Sakshi
+###  Sakshi, Devika, Mithun.
 
 #  Need Statement :
 ## |  A street chat vendor wants a mixer to start jalmura as a new item on his menu. |
