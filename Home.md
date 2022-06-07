@@ -83,7 +83,28 @@ step1: Prepare a list of design functions.
 ### Problem definition version 1.3:-
 Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
 
+###**Activity : 01**
 
-##**Activity : 01**
 |Teams| Function from user perspective | Function from designer perspective |
 |-----|--------------------------------|------------------------------------|
+|01| Holding of materials | Single machine for all the food items |
+|02| | It should  take proper amount of ingredients required |
+|03| | It should hold all the ingredients without leakage |
+|04| Indication | Machine should display quantity of food remaining |
+|05|  | It should indicate after completion of whole process |
+|06| | How much quantity it can prepare in next round |
+|07| | Machine should indicate when the component gets over |
+|08|Time consumption | It should take less amount of time to prepare jalmuri |
+|09| Serving | It should pour the mixture of food |
+|10| Power supply | It should have power supply |
+
+### **ACTIVITY :03 --> MORPHOLOGICAL CHART**
+
+|Sl.No.| Subfunctions | Means1 | Means2 | Means3 | Means4 |
+|------|--------------|--------|--------|--------|--------|
+|01 | It should hold the food items | Cylindrical | Compartments | Container | |
+|02 | Mixing Container | Mixer | Blades | Food item | |
+|03 | Mixing process | Motor | | | |
+|04 | Power supply | Battery | Electricity | | |
+|05 | Indication | Buzzer | LED Light | Sensor | |
+ 
