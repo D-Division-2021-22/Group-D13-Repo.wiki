@@ -98,12 +98,37 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |10| Power supply | It should have power supply |
 
 ### **ACTIVITY :03 --> MORPHOLOGICAL CHART**
-
-|Sl.No.| Subfunctions | Means1 | Means2 | Means3 | Means4 |
+ 
+|Sl. No.| Sub functions | Means1 | Means2 | Means3 | Means4 |
 |------|--------------|--------|--------|--------|--------|
 |01 | It should hold the food items | Cylindrical | Compartments | Container | |
 |02 | Mixing Container | Mixer | Blades | Food item | |
 |03 | Mixing process | Motor | | | |
 |04 | Power supply | Battery | Electricity | | |
 |05 | Indication | Buzzer | LED Light | Sensor | |
+
+
+###TASK 01- Assign weight to the objectives 
+
+|Objectives | Weights |
+|-----------|---------|
+|Safety | 9|
+|Ease of use |8 |
+|Portability | 8|
+|Use of standard parts |9 |
+|Cost |  7|
+
+###TASK 02- Write Pugh chart for the 4 alternative designs shown in figures
+|Design Objectives | Weights |Design 1 | Design 2 | Design 3 |
+|------------------|---------|---------|----------|----------|
+|Safety | 9| ++ |Datum|++|
+|Ease of use |8 |  - | Datum | + |
+|Portability | 8| -- | Datum | ++ |
+|Use of standard parts |9 | ++ | Datum | - |
+|Cost |  7| -- | Datum | ++ |
+|Score(+) | | 36 | Datum | 56 |
+|Score(-) | | 38 | Datum | 9 |
+|Total | 41 |-2 | Datum | 47 |
+ 
+
  
