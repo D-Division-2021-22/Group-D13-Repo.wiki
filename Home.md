@@ -1,7 +1,7 @@
 ###  1. Problem definition D13 : 
 ###  Sakshi, Devika, Mithun.
 #  Need Statement :
-## |  A street chat vendor wants a mixer to start jalmura as a new item on his menu. |
+##  |  A street chat vendor wants a mixer to start jalmura as a new item on his menu. |
 ### 1.1 Question and answer:
 |Sl.no| Questions | Answers | Objective/Function/Constraint |
 |-----|-----------|---------|-------------------------------|
@@ -25,7 +25,7 @@
 |18| In how many days do you need your machine to be ready | Around 55-60 days | Constraint |
 
 
-### 1.2 Basic survey and requirements.
+###  1.2 Basic survey and requirements.
 |SL.NO.| Observation from Survey | Requirements | 
 |------|-------------------------|--------------|
 |1| Weight of the machine | The machine should be weighing around 3-4kg as it can be carried easily |
@@ -36,7 +36,7 @@
 |6| Speed to be used for the process | Almost 200rpm speed to be maintained |
 |7| The type of motor to be used | A dc motor to be used |
 
-### 1.3 Identifying the Client objectives.
+###  1.3 Identifying the Client objectives.
 step 1: Prepare a list of design objectives.
 |Sl.no| Objectives |
 |-----|------------|
@@ -48,7 +48,7 @@ step 1: Prepare a list of design objectives.
 |6| There should be some aesthetic looks |
 |7| A dc motor should be used for the rotating motion |
 
-### Problem definition version 1.1:-
+###  Problem definition version 1.1:-
 Design a automatic jalmura mixing machine which will mix all the food items. Machine should be portable, with a manual operating and provided with battery supply. There should be some aesthetic looks, and a dc motor should be used for the rotating motion. 
 
 ### 1.4 Identify constraints  
@@ -82,7 +82,7 @@ step1: Prepare a list of design functions.
 ### Problem definition version 1.3:-
 Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
 
-###**Activity : 01**
+### **Activity : 01**
 
 |Teams| Function from user perspective | Function from designer perspective |
 |-----|--------------------------------|------------------------------------|
