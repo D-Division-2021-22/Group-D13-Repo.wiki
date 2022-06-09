@@ -9,7 +9,7 @@
 |2| Yes we can prepare this machine, do you need one mixing component or separate components are attached to a system | We need a single mixing component machine | Function |
 |3| Do you need a semi automatic machine or fully automatic machine | We are in need of automatic machine | Objective |
 |4| What's your budget for this machine | Around 3000-3500 per machine | Constraint |
-|5| What is the size of the machine you want | Around 2 cubic feet | Constraint |
+|5| What is the size of the machine you want | Around 2*2*2  feet | Constraint |
 |6| Should the machine be portable or fixed | Machine should be portable so that it can be easily carrable by the vendor | Objective |
 |7| Machine should be with a supply of electricity or battery supply | Machine should be with a battery supply | Objective |
 |8| How many plates of jalmura do you want in a single preparation | Around 5 plates minimum | Constraint |
@@ -31,7 +31,7 @@
 |1| Weight of the machine | The machine should be weighing around 3-4kg as it can be carried easily |
 |2| No. of plates the machine should prepare at single preparation | Around 5 plates minimum |
 |3| Budget for the machine | Around 3000-3500 per machine |
-|4| Size of the machine | 2 cubic feet |
+|4| Size of the machine | 2*2*2 feet |
 |5| No. of blades to be used in the mixing process | Around 4 blades to be used |
 |6| Speed to be used for the process | Almost 200rpm speed to be maintained |
 |7| The type of motor to be used | A dc motor to be used |
@@ -55,7 +55,7 @@ Design a automatic jalmura mixing machine which will mix all the food items. Mac
 step1: Prepare a list of design constraints.
 |Sl.no.| Constraints | 
 |------|-------------|
-|1| Dimensions 2 cubic feet |
+|1| Dimensions 2*2*2 feet |
 |2| Machine should prepare 5 plates minimum at single preparation |
 |3| Machine should weight around 3-4kg |
 |4| Machine should cost within 3500rs |
@@ -65,7 +65,7 @@ step1: Prepare a list of design constraints.
 
 ### Problem definition version 1.2:-
 
-Design a machine of size 2 cubic feet, with capacity of at least 5 plates at a single preparation. Machine weighing around 3-4kgs, should cost within 3500rs, around 4 blades should be used for the mixing process, a speed of 200rpm should be supplied for the process and the machine should be ready within 55-60 days.
+Design a machine of size 2*2*2 feet, with capacity of at least 5 plates at a single preparation. Machine weighing around 3-4kgs, should cost within 3500rs, around 4 blades should be used for the mixing process, a speed of 200rpm should be supplied for the process and the machine should be ready within 55-60 days.
 
 ### 1.5 Establish functions
 step1: Prepare a list of design functions.
@@ -80,7 +80,7 @@ step1: Prepare a list of design functions.
 |6| Machine should indicate with a beep after the completion of the process |
 
 ### Problem definition version 1.3:-
-Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
+Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2*2*2 feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
 
 
 
@@ -111,11 +111,10 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 
 |Sl. No.| Sub functions | Means1 | Means2 | Means3 | Means4 |
 |------|--------------|--------|--------|--------|--------|
-|01 | It should hold the food items | Cylindrical | Compartments | Container | |
-|02 | Mixing Container | Mixer | Blades | Food item | |
-|03 | Mixing process | Motor | | | |
-|04 | Power supply | Battery | Electricity | | |
-|05 | Indication | Buzzer | LED Light | Sensor | |
+|01 | It should hold the food items |<IMG SRC="https://user-images.githubusercontent.com/105409939/172761320-ca47f31c-0707-40e7-b4b2-d2f6d779a458.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172761851-0c384258-92f7-4aae-a37a-11f466d834b6.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172762071-85769d19-2e01-4dab-9446-3ba5592b6f1a.jpeg" height=100 width=100>| 
+|02 | Mixing process |<IMG SRC="https://user-images.githubusercontent.com/105409939/172762573-dc80313f-3edf-4dda-963f-e7d5b1fa4798.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172762788-52d5928e-6db3-457a-9669-b763d78f9291.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172762910-436c105d-ff69-4eb7-a2e4-b54d2eab56fd.jpeg" height=100 width=100>|
+|03| Power supply |<IMG SRC="https://user-images.githubusercontent.com/105409939/172763344-094f19cc-b0bc-4a9d-8e23-acc2a2a8cbfc.jpeg" Height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172763695-831a02b5-f0c2-466d-a207-fd2c672f3e37.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172763820-19059658-262e-436b-b92d-c348356ff178.jpeg" height=100 width=100>|
+|04 | Indication |<IMG SRC="https://user-images.githubusercontent.com/105409939/172764159-5c2d87b1-aa36-454e-9448-3733b49c726d.jpeg" Height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172764316-119b6eb1-965b-4cdb-98be-b015471df3da.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172764425-b0c68325-d5d0-432f-9aaf-c631136fa0a5.jpeg" height=100 width=100>|
 
 ### ACTIVITY : FUNCTION TREE
 
