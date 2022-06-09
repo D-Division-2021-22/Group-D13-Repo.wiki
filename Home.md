@@ -155,10 +155,25 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
  
 ### Concept generation:
 ## Design 1:
-|<img src="https://user-images.githubusercontent.com/105409939/172756589-635ab4f8-d15f-45f3-ae08-b9369004c29b.jpeg" height=250 width=250>
+|<img src="https://user-images.githubusercontent.com/105409939/172756589-635ab4f8-d15f-45f3-ae08-b9369004c29b.jpeg" height=500 width=500>
 
 ## Design 2:
-|<img src="https://user-images.githubusercontent.com/105409939/172756887-88d4f8f1-efcf-4592-97ae-2059ea22bdbd.jpeg" height=300 width=300>
+|<img src="https://user-images.githubusercontent.com/105409939/172756887-88d4f8f1-efcf-4592-97ae-2059ea22bdbd.jpeg" height=500 width=500>
 
 ## Design 3:
-|<img src="https://user-images.githubusercontent.com/105409939/172756776-ff6a5140-57e0-417e-92e3-09936214b908.jpeg" height=300 width=300>
+|<img src="https://user-images.githubusercontent.com/105409939/172756776-ff6a5140-57e0-417e-92e3-09936214b908.jpeg" height=500 width=500>
+
+## Activity 2.2: Subsystem list
+|Sl.no| Subsystem |
+|-----|-----------|
+|1| Inlet system |
+|2| Mixing system |
+|3| Indication system |
+
+
+
+|<IMG SRC="https://user-images.githubusercontent.com/105409939/172777198-dfb77baa-1ce2-4fdf-b1b1-74f38b0668d3.jpeg" height=1000 width=1000>|
+
+
+
+
