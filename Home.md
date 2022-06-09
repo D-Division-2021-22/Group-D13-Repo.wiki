@@ -154,4 +154,14 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |Score(-) | | 38 | Datum | 9 |
 |Total | 41 |-2 | Datum | 47 |
  
+### Concept generation:
+## Design 1:
+|<img src="https://user-images.githubusercontent.com/105409939/172756589-635ab4f8-d15f-45f3-ae08-b9369004c29b.jpeg" height=250 width=250>
+
+## Design 2:
+|<img src="https://user-images.githubusercontent.com/105409939/172756887-88d4f8f1-efcf-4592-97ae-2059ea22bdbd.jpeg" height=300 width=300>
+
+## Design 3:
+|<img src="https://user-images.githubusercontent.com/105409939/172756776-ff6a5140-57e0-417e-92e3-09936214b908.jpeg" height=300 width=300>
+
 
