@@ -9,7 +9,7 @@
 |2| Yes we can prepare this machine, do you need one mixing component or separate components are attached to a system | We need a single mixing component machine | Function |
 |3| Do you need a semi automatic machine or fully automatic machine | We are in need of automatic machine | Objective |
 |4| What's your budget for this machine | Around 3000-3500 per machine | Constraint |
-|5| What is the size of the machine you want | Around 2*2*2  feet | Constraint |
+|5| What is the size of the machine you want | Around 2 cubic feet | Constraint |
 |6| Should the machine be portable or fixed | Machine should be portable so that it can be easily carrable by the vendor | Objective |
 |7| Machine should be with a supply of electricity or battery supply | Machine should be with a battery supply | Objective |
 |8| How many plates of jalmura do you want in a single preparation | Around 5 plates minimum | Constraint |
@@ -31,7 +31,7 @@
 |1| Weight of the machine | The machine should be weighing around 3-4kg as it can be carried easily |
 |2| No. of plates the machine should prepare at single preparation | Around 5 plates minimum |
 |3| Budget for the machine | Around 3000-3500 per machine |
-|4| Size of the machine | 2*2*2 feet |
+|4| Size of the machine | 2 cubic feet |
 |5| No. of blades to be used in the mixing process | Around 4 blades to be used |
 |6| Speed to be used for the process | Almost 200rpm speed to be maintained |
 |7| The type of motor to be used | A dc motor to be used |
@@ -55,7 +55,7 @@ Design a automatic jalmura mixing machine which will mix all the food items. Mac
 step1: Prepare a list of design constraints.
 |Sl.no.| Constraints | 
 |------|-------------|
-|1| Dimensions 2*2*2 feet |
+|1| Dimensions 2 cubic feet |
 |2| Machine should prepare 5 plates minimum at single preparation |
 |3| Machine should weight around 3-4kg |
 |4| Machine should cost within 3500rs |
@@ -65,7 +65,7 @@ step1: Prepare a list of design constraints.
 
 ### Problem definition version 1.2:-
 
-Design a machine of size 2*2*2 feet, with capacity of at least 5 plates at a single preparation. Machine weighing around 3-4kgs, should cost within 3500rs, around 4 blades should be used for the mixing process, a speed of 200rpm should be supplied for the process and the machine should be ready within 55-60 days.
+Design a machine of size 2 cubic feet, with capacity of at least 5 plates at a single preparation. Machine weighing around 3-4kgs, should cost within 3500rs, around 4 blades should be used for the mixing process, a speed of 200rpm should be supplied for the process and the machine should be ready within 55-60 days.
 
 ### 1.5 Establish functions
 step1: Prepare a list of design functions.
@@ -80,7 +80,7 @@ step1: Prepare a list of design functions.
 |6| Machine should indicate with a beep after the completion of the process |
 
 ### Problem definition version 1.3:-
-Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2*2*2 feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
+Design a automatic jalmura mixing machine which mixes all the food items, machine should be of the size 2 cubic feet, the budget should not be exceeding 3500 Rs, machine should be portable, battery supplied, machine should be capable of preparing minimum 5 plates at a single preparation, it should be weighing around 3-4kgs so that it can be easily carried away by the vendor, a dc motor should be used for the rotary motion, the machine should be supplied with a speed of 200rpm, the machine should display how much quantity food is remaining int he machine, also the machine should indicate with a beep after the completion of the process and the machine should be ready within 55-60 days.
 
 
 
@@ -130,7 +130,7 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
                                                                   |                                                       |
                                                     It should pour the food item in the plates available    The machine should automatically get off 
                                                     after the food is prepared                              after the completion of process
-###TASK 01- Assign weight to the objectives 
+### TASK 01- Assign weight to the objectives 
 
 
 |Objectives | Weights |
