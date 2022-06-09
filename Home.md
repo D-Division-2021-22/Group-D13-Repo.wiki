@@ -107,7 +107,18 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |04 | Power supply | Battery | Electricity | | |
 |05 | Indication | Buzzer | LED Light | Sensor | |
 
-
+### ACTIVITY : FUNCTION TREE
+                                                  Automatic jalmuri mixing machine
+                                                                  |
+           Holding of materials                         Mixing of food items                                          Indication
+                   |                                              |                                                       |
+      It should hold the food items                 Mixing of all the food ingredients                            Proper power supply
+                   |                                              |                                                       |
+     It should take proper amount of ingredients    It should mix all the ingredients in                    Indication after the completion of whole 
+                                                    the mixing container                                    process
+                                                                  |                                                       |
+                                                    It should pour the food item in the plates available    The machine should automatically get off 
+                                                    after the food is prepared                              after the completion of process
 ###TASK 01- Assign weight to the objectives 
 
 |Objectives | Weights |
@@ -118,7 +129,7 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |Use of standard parts |9 |
 |Cost |  7|
 
-###TASK 02- Write Pugh chart for the 4 alternative designs shown in figures
+### TASK 02- Write Pugh chart for the 4 alternative designs shown in figures
 |Design Objectives | Weights |Design 1 | Design 2 | Design 3 |
 |------------------|---------|---------|----------|----------|
 |Safety | 9| ++ |Datum|++|
@@ -131,4 +142,3 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |Total | 41 |-2 | Datum | 47 |
  
 
- 
