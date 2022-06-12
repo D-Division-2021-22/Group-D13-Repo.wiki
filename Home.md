@@ -1,8 +1,8 @@
 ###  1. Problem definition D13 : 
 ###  Sakshi, Devika, Mithun.
-#  Need Statement :
+#  NEED STATEMENT :
 ##  |  A street chat vendor wants a mixer to start jalmura as a new item on his menu. |
-### 1.1 Question and answer:
+### 1.1 QUESTION AND ANSWERS:
 |Sl.no| Questions | Answers | Objective/Function/Constraint |
 |-----|-----------|---------|-------------------------------|
 |1| We need an automatic jalmura mixing machine which mixes the jalmura | Yes we can create a jalmura machine which mixes all the food items | objective |
@@ -25,7 +25,7 @@
 |18| In how many days do you need your machine to be ready | Around 55-60 days | Constraint |
 
 
-###  1.2 Basic survey and requirements.
+###  1.2 BASIC SURVEY AND REQUIREMENTS.
 |SL.NO.| Observation from Survey | Requirements | 
 |------|-------------------------|--------------|
 |1| Weight of the machine | The machine should be weighing around 3-4kg as it can be carried easily |
@@ -36,7 +36,7 @@
 |6| Speed to be used for the process | Almost 200rpm speed to be maintained |
 |7| The type of motor to be used | A dc motor to be used |
 
-###  1.3 Identifying the Client objectives.
+###  1.3 IDENTIFING THE CLIENT OBJECTIVES.
 step 1: Prepare a list of design objectives.
 |Sl.no| Objectives |
 |-----|------------|
@@ -51,7 +51,7 @@ step 1: Prepare a list of design objectives.
 ###  Problem definition version 1.1:-
 Design a automatic jalmura mixing machine which will mix all the food items. Machine should be portable, with a manual operating and provided with battery supply. There should be some aesthetic looks, and a dc motor should be used for the rotating motion. 
 
-### 1.4 Identify constraints  
+### 1.4 IDENTIFY THE CONSTRAINS  
 step1: Prepare a list of design constraints.
 |Sl.no.| Constraints | 
 |------|-------------|
@@ -67,7 +67,7 @@ step1: Prepare a list of design constraints.
 
 Design a machine of size 2 cubic feet, with capacity of at least 5 plates at a single preparation. Machine weighing around 3-4kgs, should cost within 3500rs, around 4 blades should be used for the mixing process, a speed of 200rpm should be supplied for the process and the machine should be ready within 55-60 days.
 
-### 1.5 Establish functions
+### 1.5 ESTABLISH FUNCTIONS
 step1: Prepare a list of design functions.
 
 |Sl.no.| Functions |
@@ -85,22 +85,22 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 
 
 
-### **Activity : 01**
+### **ACTIVITY : 01**
 
 
 
-|Teams| Function from user perspective | Function from designer perspective |
+|Teams| Function from user's perspective | Function from designer's perspective |
 |-----|--------------------------------|------------------------------------|
-|01| Holding of materials | Single machine for all the food items |
-|02| | It should  take proper amount of ingredients required |
-|03| | It should hold all the ingredients without leakage |
-|04| Indication | Machine should display quantity of food remaining |
-|05|  | It should indicate after completion of whole process |
-|06| | How much quantity it can prepare in next round |
-|07| | Machine should indicate when the component gets over |
-|08|Time consumption | It should take less amount of time to prepare jalmuri |
-|09| Serving | It should pour the mixture of food |
-|10| Power supply | It should have power supply |
+|01| Storage of food items| Storage of food items |
+|02| It should take proper amount of ingredients required | It should  take proper amount of ingredients required |
+|03| It should hold all the ingredients without any leakage | It should hold all the ingredients without any leakage |
+|04| Machine should display quantity of food remaining | Machine should display quantity of food remaining |
+|05| It should indicate after the completion of whole process| It should indicate after the completion of whole process |
+|06| Machine should indicate when the component gets over | Machine should indicate when the component gets over |
+|07| It should take less amount of time to prepare the food item | It should take less amount of time to prepare the food item |
+|08| Provision to hold the prepared food item | Provision to hold the prepared food item |
+|09| It should have proper power supply | It should have proper power supply |
+|10| Provision to refill the food items | Provision to refill the food items |
 
 
 
@@ -154,22 +154,52 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |Total | 41 |-2 | Datum | 47 |
  
 ### Concept generation:
-## Design 1:
+## Design 1: Sakshi
 |<img src="https://user-images.githubusercontent.com/105409939/172756589-635ab4f8-d15f-45f3-ae08-b9369004c29b.jpeg" height=500 width=500>
 
-## Design 2:
+## Design 2: Devika 
 |<img src="https://user-images.githubusercontent.com/105409939/172756887-88d4f8f1-efcf-4592-97ae-2059ea22bdbd.jpeg" height=500 width=500>
 
-## Design 3:
+## Design 3: Mithun
 |<img src="https://user-images.githubusercontent.com/105409939/172756776-ff6a5140-57e0-417e-92e3-09936214b908.jpeg" height=500 width=500>
 
-## Activity 2.2: Subsystem list
+## Activity 2.2: SUBSYSTEM LIST :
 |Sl.no| Subsystem |
 |-----|-----------|
 |1| Inlet system |
 |2| Mixing system |
 |3| Indication system |
 |4| Output system |
+
+
+##  3.5 INTERACTION DETAILS :
+|Sl.no| Inlet system | Mixing system | Indication system | Output system |
+|-----|--------------|---------------|-------------------|---------------|
+|1| Material interaction | Yes | No | Yes |
+|2| Data interaction | No | Yes | Yes |
+|3| Spatial interaction | Yes | No | No |
+
+
+|Sl.no| Mixing system | Inlet system | Indication system | Output system |
+|-----|---------------|--------------|-------------------|---------------|
+|1| Material interaction | No | No | Yes |
+|2| Data interaction | Yes | Yes | Yes |
+|3| Spatial interaction | Yes | No | No |
+
+
+|Sl.no| Indication system | Mixing system | Inlet system | Output system |
+|-----|-------------------|---------------|--------------|---------------|
+|1| Material interaction | Yes | No | Yes |
+|2| Data interaction | No | Yes | Yes |
+|3| Spatial interaction | Yes | Yes | No |
+
+
+|Sl.no| Output system | Indication system | Mixing system | Inlet system | 
+|-----|---------------|-------------------|---------------|--------------|
+|1| Material interaction | No | Yes | No |
+|2| Data interaction | Yes | No | Yes |
+|3| Spatial interaction | No | Yes | Yes |
+
 
 
 
