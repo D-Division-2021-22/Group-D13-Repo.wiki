@@ -116,8 +116,7 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |03| Power supply |<IMG SRC="https://user-images.githubusercontent.com/105409939/172763344-094f19cc-b0bc-4a9d-8e23-acc2a2a8cbfc.jpeg" Height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172763695-831a02b5-f0c2-466d-a207-fd2c672f3e37.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172763820-19059658-262e-436b-b92d-c348356ff178.jpeg" height=100 width=100>|
 |04 | Indication |<IMG SRC="https://user-images.githubusercontent.com/105409939/172764159-5c2d87b1-aa36-454e-9448-3733b49c726d.jpeg" Height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172764316-119b6eb1-965b-4cdb-98be-b015471df3da.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172764425-b0c68325-d5d0-432f-9aaf-c631136fa0a5.jpeg" height=100 width=100>|
 
-### ACTIVITY : FUNCTION TREE
-
+### ACTIVITY : FUNCTION TREE 
 
                                                   Automatic jalmuri mixing machine
                                                                   |
