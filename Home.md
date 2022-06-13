@@ -198,6 +198,7 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |1| Material interaction | No | Yes | No |
 |2| Data interaction | Yes | No | Yes |
 |3| Spatial interaction | No | Yes | Yes |
+  
 
 
 
