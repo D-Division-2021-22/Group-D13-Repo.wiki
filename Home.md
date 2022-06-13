@@ -85,6 +85,9 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 
 
 
+
+
+
 ### **ACTIVITY : 01** UNDERSTANDING FUNCTIONS FROM USER'S AND DESIGNER'S PERSPECTIVE:
 
 
