@@ -117,18 +117,9 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |04 | Indication |<IMG SRC="https://user-images.githubusercontent.com/105409939/172764159-5c2d87b1-aa36-454e-9448-3733b49c726d.jpeg" Height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172764316-119b6eb1-965b-4cdb-98be-b015471df3da.jpeg" height=100 width=100>|<IMG SRC="https://user-images.githubusercontent.com/105409939/172764425-b0c68325-d5d0-432f-9aaf-c631136fa0a5.jpeg" height=100 width=100>|
 
 ### **ACTIVITY : 02 - FUNCTION TREE** 
+![function tree](https://user-images.githubusercontent.com/105409939/173280361-4e23b659-a50b-4819-ba79-d547bfbbeac7.png)
 
-                                                  Automatic jalmuri mixing machine
-                                                                  |
-           Holding of materials                         Mixing of food items                                          Indication
-                   |                                              |                                                       |
-      It should hold the food items                 Mixing of all the food ingredients                            Proper power supply
-                   |                                              |                                                       |
-     It should take proper amount of ingredients    It should mix all the ingredients in                    Indication after the completion of whole 
-                                                    the mixing container                                    process
-                                                                  |                                                       |
-                                                    It should pour the food item in the plates available    The machine should automatically get off 
-                                                    after the food is prepared                              after the completion of process
+     
 ### TASK 01- Assign weight to the objectives 
 
 
@@ -161,6 +152,15 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 
 ## Design 3: Mithun
 |<img src="https://user-images.githubusercontent.com/105409939/172756776-ff6a5140-57e0-417e-92e3-09936214b908.jpeg" height=500 width=500>
+
+
+
+
+
+
+## ACTIVITY:2- FUNCTION CLUSTERING:
+![clustering](https://user-images.githubusercontent.com/105409939/173282609-1656b586-62e0-4fd5-95d4-8e74b0fd2ef6.png)
+
 
 ## Activity 2.2: SUBSYSTEM LIST :
 |Sl.no| Subsystem |
