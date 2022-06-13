@@ -1,5 +1,5 @@
 ###  1. Problem definition D13 : 
-###  Sakshi, Devika, Mithun.
+##   | AUTOMATIC JALMURI MIXING MACHINE |
 #  NEED STATEMENT :
 ##  |  A street chat vendor wants a mixer to start jalmura as a new item on his menu. |
 ### 1.1 QUESTION AND ANSWERS:
