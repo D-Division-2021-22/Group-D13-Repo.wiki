@@ -148,7 +148,8 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |<img src="https://user-images.githubusercontent.com/105409939/172756589-635ab4f8-d15f-45f3-ae08-b9369004c29b.jpeg" height=500 width=500>
 
 ## Design 2: Devika 
-|<img src="https://user-images.githubusercontent.com/105409939/172756887-88d4f8f1-efcf-4592-97ae-2059ea22bdbd.jpeg" height=500 width=500>
+|< img src="https://user-images.githubusercontent.com/105409939/173315425-4d302220-ca16-4dd6-97b5-9ee6621d526f.jpeg" height=500 width=500>
+ 
 
 ## Design 3: Mithun
 |<img src="https://user-images.githubusercontent.com/105409939/172756776-ff6a5140-57e0-417e-92e3-09936214b908.jpeg" height=500 width=500>
