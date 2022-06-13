@@ -21,7 +21,7 @@
 |14| Do you need any aesthetic look | Yes if possible within the given budget | Objective |
 |15| How many blades to be used for the mixing process | Around 4 blades to be used for the mixing | Constraint |
 |16| Which kind of motor should be used | A dc motor to be used for the rotating motion | Objective |
-|17| What should be the speed of the machine | The speed should be 200 rpm | Constraint |
+|17| What should be the speed of the machine | The speed should be 200 rpm | Constraint | 
 |18| In how many days do you need your machine to be ready | Around 55-60 days | Constraint |
 
 
