@@ -134,7 +134,7 @@ Design a automatic jalmura mixing machine which mixes all the food items, machin
 |Use of standard parts |9 |
 |Cost |  7|
 
-### TASK 02- Write Pugh chart for the 4 alternative designs shown in figures
+### TASK 02- Write Pugh chart for the 3 alternative designs shown in figures
 |Design Objectives | Weights |Design 1 | Design 2 | Design 3 |
 |------------------|---------|---------|----------|----------|
 |Safety | 9| ++ |Datum|++|
