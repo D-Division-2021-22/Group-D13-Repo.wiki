@@ -4,7 +4,7 @@
 ##  |  A street chat vendor wants a mixer to start jalmuri as a new item on his menu |
 ### 1.1 QUESTION AND ANSWERS:
 |Sl.no| Questions | Answers | Objective/Function/Constraint |
-|-----|-----------|---------|-------------------------------|
+
 |1| We need an automatic jalmuri mixing machine which mixes the jalmuri | Yes we can create a jalmuri machine which mixes all the food items | Objective |
 |2| Do you need one mixing component or separate components are attached to a system | We need a single mixing component machine | Objective|
 |3| Do you need a semi automatic machine or fully automatic machine | We are in need of automatic machine | Objective |
