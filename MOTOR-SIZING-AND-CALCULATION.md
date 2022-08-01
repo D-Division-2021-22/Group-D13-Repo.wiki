@@ -76,8 +76,8 @@ MASS OF SHAFT :
 ###     =  2.52 kgs.
 
 ### TORQUE = [ Total weight  * Radius ].
-###       = [ 2.52  * 1.25 ] .
-###       = 3.15 kgs . * 1.25
+###       = [ 2.52  * 5] .
+###       = 12.6 kgs * 5
 ###       =1.64   
      
 ###     =  [Torque * Factor of safety ].
