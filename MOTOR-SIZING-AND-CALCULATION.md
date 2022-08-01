@@ -75,13 +75,13 @@
 ###     =  0.23 + 0.573
 ###     =  0.803 kgs.
 
-### TORQUE = [ Total weight  * ( Radius )^2 ].
-###       = [ 0.803  * ( 5 )^2] .
-###       =  20.075 kgs cm^2.   
+### TORQUE = [ Total weight  * ( Radius ) ].
+###       = [ 0.803  * ( 5 )] .
+###       =  4.015 kgs cm^2.   
      
 ###     =  [Torque * Factor of safety ].
-###    =  [ 20.075 * 1.5 ]
-###    =  30.1125 kgs.
+###    =  [ 4.015 * 1.5 ]
+###    =  6.0225 kgs.
 
 ## DC MOTOR = 60rpm.
 ## ADAPTER = 12V. 
