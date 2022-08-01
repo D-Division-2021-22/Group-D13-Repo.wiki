@@ -1,6 +1,6 @@
  ## MASS OF BOX:
 
-### Volume of box =  [ Length * Breadth * Height *Thickness ]  of the box.
+### Volume of box =  [ Length * Breadth *Thickness ]  of the box.
 ###              =  [ 45* 20 * 0.4 ] cm^3.
 ###              =  360 cm^3.
 ### Density of box =1 gm/ cm^-3.
