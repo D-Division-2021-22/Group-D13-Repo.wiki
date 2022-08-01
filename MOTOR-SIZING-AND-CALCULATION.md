@@ -62,21 +62,26 @@ MASS OF SHAFT :
 ###          =  2021  gms. 
 ###          = 2.021 kgs
 
-### Mass = [ Mass of 2 small planks + Mass of shaft + Mass of jalmuri ].
-###      = [ 2.569 + 248.024 + 500 ]
-###      = 750.6 gms
-###      = 0.75 kgs 
+### Mass = [ Mass of 2 small planks + Mass of cylinder + Mass of jalmuri ].
+###      = [ 2.569 + 1296.82 + 500 ]
+###      = 1800 gms
+###      = 1.8 kgs 
 
 ### FORCE = [ Mass* Coefficient of friction ].
-##      = [  0.75 * 0.4 ] N .
-##      = 0.3 N. 
+##      = [  1.8 * 0.4 ] kgs .
+##      = 0.72 kgs.
 
-### TORQUE = [ Force * Radius ].
-###       = [ 0.3  *  1.25 ] Ncm.
-###       = 0.375 Ncm.  
+### Total  weight 
+###     =  0.72 + 1.8
+###     =  2.52 kgs.
+
+### TORQUE = [ Total weight  * Radius ].
+###       = [ 2.52  *  1.25 ] .
+###       = 3.15 kgs . * 1.25
+###       =1.64   
      
 ###     =  [Torque * Factor of safety ].
-###    =  [0.375 * 1.5 ]
+###    =  [ * 1.5 ]
 ###    =  0.5625.
 
 ## DC MOTOR = 60rpm.
