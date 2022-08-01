@@ -63,8 +63,9 @@
      
 ##  =  [Torque * Factor of safety ].
     =  [2.71 * 1.5 ]
-    =  4.065
+    =  4.065.
 
-## DC MOTOR = 60rpm
+## DC MOTOR = 60rpm.
+## ADAPTER = 12V. 
 
 
