@@ -42,7 +42,7 @@
 ###                      = [ 1,1 * 1.18 ]cm^3 * gms/cm^-3.
 ###                      = 1.298 gms. 
 
-## TOTAL MASS =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + ].
+### TOTAL MASS =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + ].
 ###          = [ 14400 + 1296.82 + 53 + 3.93 + 1.298 ]gms.
 ###          = 1355.048  gms.
 ###          = 1.355kgs.
