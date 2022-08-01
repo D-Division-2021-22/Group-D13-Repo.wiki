@@ -11,7 +11,7 @@
 # MASS OF ROTATING CYLINDER : 
 
 ## Volume of cylinder = [ Pi * (Radius )^2 * Height * Thickness] of cylinder .
-###                    = [3.14 * (15)^2 * 4 * 0.1 ].
+###                    = [3.14 * (15)^2 * 4 * 0.1 ] cm^3.
 ###                    = 282.6 cm^3.
 ## density of cylinder = 1.18 gm/cm^-3.
 ## Mass of cylinder= [ Volume * Mass ] of cylinder.
@@ -20,9 +20,13 @@
 
 # MASS OF 2 SMALL CYLINDER : 
 
-## Volume of cylinder = [ Pi * (Radius )^2 * Height  * Thickness ] of cylinder.
-###                    = [ 3.14 * (8)*2 * 2 * 0.1 ].
+## Volume of small cylinder = [ Pi * (Radius )^2 * Height  * Thickness ] of cylinder.
+###                    = [ 3.14 * (8)*2 * 2 * 0.1 ] cm^3.
 ###                    = 40.192 cm^3.
+## Density of small cylinder = 1.18 gm/cm^-3.
+## Mass of small cylinder = [volume * Density ] of small cylinder.
+###                       = [40.192 * 1.18 ] cm^3 * gms/cm^-3.
+###                       = 94.85 gms.
 
 # MASS OF PLANK : 
 
