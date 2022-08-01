@@ -47,15 +47,15 @@
 ###          = 1355.048  gms.
 ###          = 1.355kgs.
 
-## FORCE = [  Total mass* Coefficient of friction ].
+### FORCE = [  Total mass* Coefficient of friction ].
 ##      = [ 1.355 * 0.4 ] N .
 ##      = 0.542 N. 
 
-## TORQUE = [ Force * Radius ].
+### TORQUE = [ Force * Radius ].
 ###       = [ 0.542 *  5 ] Ncm.
 ###       = 2.71 Ncm.  
      
-##     =  [Torque * Factor of safety ].
+###     =  [Torque * Factor of safety ].
 ###    =  [2.71 * 1.5 ]
 ###    =  4.065.
 
