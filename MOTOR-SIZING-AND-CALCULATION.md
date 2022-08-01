@@ -46,6 +46,10 @@
 ## Density of small planks = 1.18 gms/cm^-3.
 ## Mass of small  planks = [ Volume * Density ] of small planks .
 ###                      = [ 2.75 * 1.18 ]cm^3 * gms/cm^-3.
-###                      = 3.245 gms.    
+###                      = 3.245 gms. 
+
+# TOTAL MASS = [ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks ].
+###          = [ 256 + 333.468 + 94.85 + 19.96+ 3.245 ]gms.
+###          = 707.523 gms.  
 
 
