@@ -1,17 +1,17 @@
  # MASS OF BOX:
 
 ## Volume of box =  [ Length * Breadth * Thickness ]  of the box.
-###              =  [32 * 4 * 2 ] cm^3.
-###              =   256 cm^3.
+###              =  [45 * 4 * 0.4 ] cm^3.
+###              =   72 cm^3.
 ## Density of box =1 gm/ cm^-3.
 ## Mass of box = [Volume  * Density ] of box.
-##             =  [256 * 1]cm^3 * gms/cm^-3.
-###            = 256 gms.
+##             =  [72 * 1]cm^3 * gms/cm^-3.
+###            = 72 gms.
 
 # MASS OF ROTATING CYLINDER : 
 
 ## Volume of cylinder = [ Pi * (Radius )^2 * Height * Thickness] of cylinder .
-###                    = [3.14 * (15)^2 * 4 * 0.1 ] cm^3.
+###                    = [3.14 * (5)^2 *  * 0.1 ] cm^3.
 ###                    = 282.6 cm^3.
 ## density of cylinder = 1.18 gm/cm^-3.
 ## Mass of cylinder= [ Volume * Mass ] of cylinder.
