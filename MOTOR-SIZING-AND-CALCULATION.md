@@ -57,14 +57,19 @@ MASS OF SHAFT :
 ### Mass of shaft = [ Volume * Density ] of shaft.
 ###               = 248.024 gms.
 
-### TOTAL MASS =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + ].
-###          = [ 14400 + 1296.82 + 53 + 3.93 + 1.298 ]gms.
-###          = 1355.048  gms. 
-###          = 1.355kgs.
+### TOTAL MASS MODEL  =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + Mass of shaft].
+###          = [ 360 + 1296.82 + 106.2 +7.86 +2.596 + 248.024 ]gms.
+###          =  2021  gms. 
+###          = 2.021 kgs
 
-### FORCE = [  Total mass* Coefficient of friction ].
-##      = [ 1.355 * 0.4 ] N .
-##      = 0.542 N. 
+### Mass = [ Mass of 2 small planks + Mass of shaft + Mass of jalmuri ].
+###      = [ 2.569 + 248.024 + 500 ]
+###      = 750.6 gms
+###      = 0.75 kgs 
+
+### FORCE = [ Mass* Coefficient of friction ].
+##      = [  0.75 * 0.4 ] N .
+##      = 0.3 N. 
 
 ### TORQUE = [ Force * Radius ].
 ###       = [ 0.542 *  5 ] Ncm.
