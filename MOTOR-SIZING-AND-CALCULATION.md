@@ -48,7 +48,7 @@
 ###                      = [ 2.2 * 1.18 ]cm^3 * gms/cm^-3.
 ###                      = 2.596 gms. 
 
-MASS OF SHAFT : 
+## MASS OF SHAFT : 
 
 ## Volume of shaft = [ Length * Pi * ( Radius )^2 ) + ( Length * Breadth )].
 ###                = [ ( 30 * 3.14 * (1.25)^2 ) + ( 21 * 3 ) ].
