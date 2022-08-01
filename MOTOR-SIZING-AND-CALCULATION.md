@@ -18,10 +18,10 @@
 ###                       = [90 * 1.18 ] cm^3 * gms/cm^-3.
 ###                       = 106.2 gms.
 
-## MASS OF ROTATING CYLINDER : 
+## MASS OF ROTATING CONTAINER : 
 
-### Volume of cylinder = [ Pi * (Radius )^2 * Height * Thickness] of cylinder .
-###                    = [3.14 * (5)^2 * 35 * 0.4 ] cm^3.
+### Volume of cylinder = [Length * Breadth * Thickness] of container .
+###                    = [30 * 5 * 0. ] cm^3.
 ###                    =  1099 cm^3
 ### density of cylinder = 1.18 gm/cm^-3.
 ### Mass of cylinder= [ Volume * Mass ] of cylinder.
