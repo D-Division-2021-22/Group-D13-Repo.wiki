@@ -8,16 +8,6 @@
 ###              =  [360 * 1]cm^3 * gms/cm^-3.
 ###              = 360 gms.
 
-## MASS OF ROTATING CYLINDER : 
-
-### Volume of cylinder = [ Pi * (Radius )^2 * Height * Thickness] of cylinder .
-###                    = [3.14 * (5)^2 * 35 * 0.4 ] cm^3.
-###                    =  1099 cm^3
-### density of cylinder = 1.18 gm/cm^-3.
-### Mass of cylinder= [ Volume * Mass ] of cylinder.
-###                  =[ 1099  * 1.18 ]cm^3 * gms/cm^-3.
-###                  =1296.82gms
-
 ## MASS OF 2 SMALL BOXES : 
 
 ### Volume of 2 small boxes  = 2 * [Length * Breadth  * Thickness ] of cylinder.
@@ -28,12 +18,28 @@
 ###                       = [90 * 1.18 ] cm^3 * gms/cm^-3.
 ###                       = 106.2 gms.
 
+## MASS OF ROTATING CYLINDER : 
+
+### Volume of cylinder = [ Pi * (Radius )^2 * Height * Thickness] of cylinder .
+###                    = [3.14 * (5)^2 * 35 * 0.4 ] cm^3.
+###                    =  1099 cm^3
+### density of cylinder = 1.18 gm/cm^-3.
+### Mass of cylinder= [ Volume * Mass ] of cylinder.
+###                  =[ 1099  * 1.18 ]cm^3 * gms/cm^-3.
+###                  =1296.82gms
+
 ## MASS OF PLANK : 
 
-### Volume of plank =  [Length * Breadth * Thickness ] of plank .
-###               =  [15 * 1 * 0.2 ] cm^3.
-###               =   3 cm^3.
+### Volume of plank =  2 * [Length * Breadth * Thickness ] of plank .
+###               =  2 * [15 * 1 * 0.2 ] cm^3.
+###               =   6 cm^3.
 ### Density of plank  = 1.31 gms/cm^-3.
+### Mass of  plank = [volume * density ] of plank.
+###                = [ 6 * 1.31 ]
+###                = 7.86 gms 
+
+## MASS OF 2 SMALL PLANKS : 
+
 ### Volume of 2 small planks = 2 * [ Length * Breadth * Thickness ] of small planks.
 ###                       = 2 * [ 11 * 0.5 * 0.2 ]cm^3 .
 ###                       = 2.2 cm^3.
@@ -41,6 +47,8 @@
 ### Mass of small  planks = [ Volume * Density ] of small planks .
 ###                      = [ 2.2 * 1.18 ]cm^3 * gms/cm^-3.
 ###                      = 2.596 gms. 
+
+MASS OF SHAFT : 
 
 ## Volume of shaft = [ Length * Pi * ( Radius )^2 ) + ( Length * Breadth )].
 ###                = [ ( 30 * 3.14 * (1.25)^2 ) + ( 21 * 3 ) ].
