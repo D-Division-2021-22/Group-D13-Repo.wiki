@@ -50,7 +50,7 @@
 
 ## MASS OF SHAFT : 
 
-## Volume of shaft = [ Length * Pi * ( Radius )^2 ) + ( Length * Breadth )].
+### Volume of shaft = [ Length * Pi * ( Radius )^2 ) + ( Length * Breadth )].
 ###                = [ ( 30 * 3.14 * (1.25)^2 ) + ( 21 * 3 ) ].
 ###                = 210.19 cm^3.
 ### Density of shaft = 1.18 gm/cm^-3.
@@ -68,8 +68,8 @@
 ###      = 0.573 kgs 
 
 ### FORCE = [ Mass* Coefficient of friction ].
-##      = [  0.573 * 0.4 ] kgs .
-##      = 0.23 kgs.
+###      = [  0.573 * 0.4 ] kgs .
+###     = 0.23 kgs.
 
 ### Total  weight 
 ###     =  0.23 + 0.573
@@ -83,7 +83,7 @@
 ###    =  [ 4.015 * 1.5 ]
 ###    =  6.0225 kgs.
 
-## DC MOTOR = 60rpm.
-## ADAPTER = 12V. 
+### DC MOTOR = 60rpm.
+### ADAPTER = 12V. 
 
 
