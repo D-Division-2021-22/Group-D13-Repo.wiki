@@ -20,13 +20,13 @@
 
 ## MASS OF ROTATING CONTAINER : 
 
-### Volume of cylinder = [Length * Breadth * Thickness] of container .
-###                    = [30 * 5 * 0. ] cm^3.
-###                    =  1099 cm^3
-### density of cylinder = 1.18 gm/cm^-3.
-### Mass of cylinder= [ Volume * Mass ] of cylinder.
-###                  =[ 1099  * 1.18 ]cm^3 * gms/cm^-3.
-###                  =1296.82gms
+### Volume of container  = [Length * Breadth * Thickness] of container .
+###                      = [30 * 5 * 0.4 ] cm^3.
+###                      =  60 cm^3.
+### density of container = 1.18 gm/cm^-3.
+### Mass of container= [ Volume * Mass ] of container.
+###                  =[ 60  * 1.18 ]cm^3 * gms/cm^-3.
+###                  = 70.8gms
 
 ## MASS OF PLANK : 
 
