@@ -10,11 +10,11 @@
 
 ## MASS OF 2 SMALL BOXES : 
 
-### Volume of 2 small boxes  = 2 * [Length * Breadth  * Thickness ] of cylinder.
+### Volume of 2 small boxes  = 2 * [Length * Breadth  * Thickness ] of boxes.
 ###                    = 2* [ 15 * 15 * 0.2 ] cm^3.
 ###                    = 90 cm^3
-### Density of small cylinder = 1.18 gm/cm^-3.
-### Mass of small cylinder = [volume * Density ] of small cylinder.
+### Density of small boxes = 1.18 gm/cm^-3.
+### Mass of small boxes  = [volume * Density ] of small boxes .
 ###                       = [90 * 1.18 ] cm^3 * gms/cm^-3.
 ###                       = 106.2 gms.
 
