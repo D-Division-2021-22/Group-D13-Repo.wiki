@@ -34,7 +34,7 @@
 ###               =  [15 * 1 * 0.2 ] cm^3.
 ###               =   3 cm^3.
 ### Density of plank  = 1.31 gms/cm^-3.
-#### Volume of small planks = [ Length * Breadth * Thickness ] of small planks.
+### Volume of small planks = [ Length * Breadth * Thickness ] of small planks.
 ###                       = [ 11 * 0.5 * 0.2 ]cm^3 .
 ###                       = 1.1 cm^3.
 ### Density of small planks = 1.18 gms/cm^-3.
