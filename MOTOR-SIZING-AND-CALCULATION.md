@@ -72,12 +72,12 @@ MASS OF SHAFT :
 ##      = 0.3 N. 
 
 ### TORQUE = [ Force * Radius ].
-###       = [ 0.542 *  5 ] Ncm.
-###       = 2.71 Ncm.  
+###       = [ 0.3  *  1.25 ] Ncm.
+###       = 0.375 Ncm.  
      
 ###     =  [Torque * Factor of safety ].
-###    =  [2.71 * 1.5 ]
-###    =  4.065.
+###    =  [0.375 * 1.5 ]
+###    =  0.5625.
 
 ## DC MOTOR = 60rpm.
 ## ADAPTER = 12V. 
