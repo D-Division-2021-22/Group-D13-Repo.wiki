@@ -51,14 +51,18 @@
 ## TOTAL MASS =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + ].
 ###          = [ 256 + 333.468 + 94.85 + 19.96+ 3.245 ]gms.
 ###          = 707.523 gms.
+###          = 0.707 kgs.
 
 ## FORCE = [  Total mass* Coefficient of friction ].
-##      = [ 707.523 * 0.4 ] N .
-##      = 283 N. 
+##      = [ 0.707 * 0.4 ] N .
+##      = 0.283 N. 
 
 ## TORQUE = [ Force * Radius ].
-###       = [ 283 *  15 ] Nm.
-###       = 4245 Nm.  
-  
+###       = [ 0.283 *  15 ] Ncm.
+###       = 4.245 Ncm.  
+     
+##  =  [Torque * Factor of safety ].
+    =  [4.245 * 1.5 ]
+    =  63.63 
 
 
