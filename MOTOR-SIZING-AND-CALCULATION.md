@@ -32,37 +32,37 @@
 
 ## Volume of plank =  [Length * Breadth * Thickness ] of plank .
 ###               =  [15 * 1 * 0.2 ] cm^3.
-###               =  15.24cm^3.
+###               =   3 cm^3.
 ## Density of plank  = 1.31 gms/cm^-3.
 ## Mass of plank  =  [ Volume * Density ] of plank.
-###               = [ 15.24 * 1.31 ]cm^3 * gms/cm^-3.
-###               =  19.96 gms . 
+###               = [ 3 * 1.31 ]cm^3 * gms/cm^-3.
+###               =  3.93 gms . 
 
 # MASS OF 2 SMALL PLANKS : 
 
 ## Volume of small planks = [ Length * Breadth * Thickness ] of small planks.
-###                       = [ 11 * 0.5 * 0.5 ]cm^3 .
-###                       = 2.75 cm^3.
+###                       = [ 11 * 0.5 * 0.2 ]cm^3 .
+###                       = 1.1 cm^3.
 ## Density of small planks = 1.18 gms/cm^-3.
 ## Mass of small  planks = [ Volume * Density ] of small planks .
-###                      = [ 2.75 * 1.18 ]cm^3 * gms/cm^-3.
-###                      = 3.245 gms. 
+###                      = [ 1,1 * 1.18 ]cm^3 * gms/cm^-3.
+###                      = 1.298 gms. 
 
 ## TOTAL MASS =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + ].
-###          = [ 256 + 333.468 + 94.85 + 19.96+ 3.245 ]gms.
-###          = 707.523 gms.
-###          = 0.707 kgs.
+###          = [ 14400 + 1296.82 + 53 + 3.93 + 1.298 ]gms.
+###          = 1355.048  gms.
+###          = 1.355kgs.
 
 ## FORCE = [  Total mass* Coefficient of friction ].
-##      = [ 0.707 * 0.4 ] N .
-##      = 0.283 N. 
+##      = [ 1.355 * 0.4 ] N .
+##      = 0.542 N. 
 
 ## TORQUE = [ Force * Radius ].
-###       = [ 0.283 *  15 ] Ncm.
-###       = 4.245 Ncm.  
+###       = [ 0.542 *  5 ] Ncm.
+###       = 2.71 Ncm.  
      
 ##  =  [Torque * Factor of safety ].
-    =  [4.245 * 1.5 ]
-    =  63.63 
+    =  [2.71 * 1.5 ]
+    =  4.065
 
 
