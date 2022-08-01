@@ -5,8 +5,8 @@
 ###              =   256 cm^3.
 ## Density of box =1 gm/ cm^-3.
 ## Mass of box = [Volume  * Density ] of box.
-## Mass of box =  [256 * 1]cm^3 * gms/cm^-3.
-###   = 256 gms.
+##             =  [256 * 1]cm^3 * gms/cm^-3.
+###            = 256 gms.
 
 # MASS OF ROTATING CYLINDER : 
 
