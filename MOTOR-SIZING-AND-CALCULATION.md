@@ -16,22 +16,22 @@
 ## density of cylinder = 1.18 gm/cm^-3.
 ## Mass of cylinder= [ Volume * Mass ] of cylinder.
 ###                  =[ 1099  * 1.18 ]cm^3 * gms/cm^-3.
-###                  =333.468 gms.
+###                  =1296.82gms
 
-# MASS OF 2 SMALL CYLINDER : 
+# MASS OF 2 SMALL BOXES : 
 
-## Volume of small cylinder = [ Pi * (Radius )^2 * Height  * Thickness ] of cylinder.
-###                    = [ 3.14 * (8)*2 * 2 * 0.1 ] cm^3.
-###                    = 40.192 cm^3.
+## Volume of 2 small boxes  = [Length * Breadth  * Thickness ] of cylinder.
+###                    = [ 15 * 15 * 0.2 ] cm^3.
+###                    = 45 cm^3
 ## Density of small cylinder = 1.18 gm/cm^-3.
 ## Mass of small cylinder = [volume * Density ] of small cylinder.
-###                       = [40.192 * 1.18 ] cm^3 * gms/cm^-3.
-###                       = 94.85 gms.
+###                       = [45 * 1.18 ] cm^3 * gms/cm^-3.
+###                       = 53 gms.
 
 # MASS OF PLANK : 
 
 ## Volume of plank =  [Length * Breadth * Thickness ] of plank .
-###               =  [15.24 * 1 * 1 ] cm^3.
+###               =  [15 * 1 * 0.2 ] cm^3.
 ###               =  15.24cm^3.
 ## Density of plank  = 1.31 gms/cm^-3.
 ## Mass of plank  =  [ Volume * Density ] of plank.
