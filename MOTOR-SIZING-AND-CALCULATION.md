@@ -26,10 +26,10 @@
 
 # MASS OF PLANK : 
 
-##Volume of plank =  [Lenght * Breadth * Thickness ] of plank 
+## Volume of plank =  [Lenght * Breadth * Thickness ] of plank 
 ###               =  [15.24 * 1 * 1 ] cm^3.
 ###               =  15.24cm^3
-##Density of plank  = 1.31 gms/cm^-3.
+## Density of plank  = 1.31 gms/cm^-3.
 ## Mass of plank  =  [ Volume * Density ] of plank.
 ###               = [ 15.24 * 1.31 ].
 ###               =  19.96 gms . 
