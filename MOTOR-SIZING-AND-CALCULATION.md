@@ -61,9 +61,9 @@
 ###       = [ 0.542 *  5 ] Ncm.
 ###       = 2.71 Ncm.  
      
-##  =  [Torque * Factor of safety ].
-    =  [2.71 * 1.5 ]
-    =  4.065.
+##     =  [Torque * Factor of safety ].
+###    =  [2.71 * 1.5 ]
+###    =  4.065.
 
 ## DC MOTOR = 60rpm.
 ## ADAPTER = 12V. 
