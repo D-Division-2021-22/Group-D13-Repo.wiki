@@ -20,13 +20,13 @@
 
 ## MASS OF 2 SMALL BOXES : 
 
-### Volume of 2 small boxes  = [Length * Breadth  * Thickness ] of cylinder.
-###                    = [ 15 * 15 * 0.2 ] cm^3.
-###                    = 45 cm^3
+### Volume of 2 small boxes  = 2 * [Length * Breadth  * Thickness ] of cylinder.
+###                    = 2* [ 15 * 15 * 0.2 ] cm^3.
+###                    = 90 cm^3
 ### Density of small cylinder = 1.18 gm/cm^-3.
 ### Mass of small cylinder = [volume * Density ] of small cylinder.
-###                       = [45 * 1.18 ] cm^3 * gms/cm^-3.
-###                       = 53 gms.
+###                       = [90 * 1.18 ] cm^3 * gms/cm^-3.
+###                       = 106.2 gms.
 
 ## MASS OF PLANK : 
 
@@ -34,17 +34,24 @@
 ###               =  [15 * 1 * 0.2 ] cm^3.
 ###               =   3 cm^3.
 ### Density of plank  = 1.31 gms/cm^-3.
-### Volume of small planks = [ Length * Breadth * Thickness ] of small planks.
-###                       = [ 11 * 0.5 * 0.2 ]cm^3 .
-###                       = 1.1 cm^3.
+### Volume of 2 small planks = 2 * [ Length * Breadth * Thickness ] of small planks.
+###                       = 2 * [ 11 * 0.5 * 0.2 ]cm^3 .
+###                       = 2.2 cm^3.
 ### Density of small planks = 1.18 gms/cm^-3.
 ### Mass of small  planks = [ Volume * Density ] of small planks .
-###                      = [ 1,1 * 1.18 ]cm^3 * gms/cm^-3.
-###                      = 1.298 gms. 
+###                      = [ 2.2 * 1.18 ]cm^3 * gms/cm^-3.
+###                      = 2.596 gms. 
+
+## Volume of shaft = [ Length * Pi * ( Radius )^2 ) + ( Length * Breadth )].
+###                = [ ( 30 * 3.14 * (1.25)^2 ) + ( 21 * 3 ) ].
+###                = 210.19 cm^3.
+### Density of shaft = 1.18 gm/cm^-3.
+### Mass of shaft = [ Volume * Density ] of shaft.
+###               = 248.024 gms.
 
 ### TOTAL MASS =[ Mass of box + Mass of cylinder + Mass of 2 small cylinders + Mass of plank + Mass of 2 small planks + ].
 ###          = [ 14400 + 1296.82 + 53 + 3.93 + 1.298 ]gms.
-###          = 1355.048  gms.
+###          = 1355.048  gms. 
 ###          = 1.355kgs.
 
 ### FORCE = [  Total mass* Coefficient of friction ].
