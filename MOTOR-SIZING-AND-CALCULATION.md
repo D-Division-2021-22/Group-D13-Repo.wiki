@@ -63,26 +63,25 @@ MASS OF SHAFT :
 ###          = 2.021 kgs
 
 ### Mass = [ Mass of 2 small planks + Mass of cylinder + Mass of jalmuri ].
-###      = [ 2.569 + 1296.82 + 500 ]
-###      = 1800 gms
-###      = 1.8 kgs 
+###      = [ 2.569 + 70.8 + 500 ]
+###      = 573.369 gms
+###      = 0.573 kgs 
 
 ### FORCE = [ Mass* Coefficient of friction ].
-##      = [  1.8 * 0.4 ] kgs .
-##      = 0.72 kgs.
+##      = [  0.573 * 0.4 ] kgs .
+##      = 0.23 kgs.
 
 ### Total  weight 
-###     =  0.72 + 1.8
-###     =  2.52 kgs.
+###     =  0.23 + 0.573
+###     =  0.803 kgs.
 
-### TORQUE = [ Total weight  * Radius ].
-###       = [ 2.52  * 5] .
-###       = 12.6 kgs * 5
-###       =1.64   
+### TORQUE = [ Total weight  * ( Radius )^2 ].
+###       = [ 0.803  * ( 5 )^2] .
+###       =  20.075 kgs cm^2.   
      
 ###     =  [Torque * Factor of safety ].
-###    =  [ * 1.5 ]
-###    =  0.5625.
+###    =  [ 20.075 * 1.5 ]
+###    =  30.1125 kgs.
 
 ## DC MOTOR = 60rpm.
 ## ADAPTER = 12V. 
