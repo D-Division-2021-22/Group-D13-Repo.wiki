@@ -1,9 +1,10 @@
-## SCRUM 4:
-## MOTOR SIZING AND CALCULATION
+## SCRUM 4: 
+
+## **MOTOR SIZING AND CALCULATION**
 
 ## SPRINT 1:
 
-## MASS OF BOX:
+### **MASS OF BOX:**
 
 ### Volume of box =  [ Length * Breadth *Thickness ]  of the box.
 ###              =  [ 45* 20 * 0.4 ] cm^3.
@@ -13,7 +14,7 @@
 ###              =  [360 * 1]cm^3 * gms/cm^-3.
 ###              = 360 gms.
 
-## MASS OF 2 SMALL BOXES : 
+### **MASS OF 2 SMALL BOXES :** 
 
 ### Volume of 2 small boxes  = 2 * [Length * Breadth  * Thickness ] of boxes.
 ###                    = 2* [ 15 * 15 * 0.2 ] cm^3.
@@ -23,7 +24,7 @@
 ###                       = [90 * 1.18 ] cm^3 * gms/cm^-3.
 ###                       = 106.2 gms.
 
-## MASS OF ROTATING CONTAINER : 
+## **MASS OF ROTATING CONTAINER :** 
 
 ### Volume of container  = [Length * Breadth * Thickness] of container .
 ###                      = [30 * 5 * 0.4 ] cm^3.
@@ -33,7 +34,7 @@
 ###                  =[ 60  * 1.18 ]cm^3 * gms/cm^-3.
 ###                  = 70.8gms
 
-## MASS OF PLANK : 
+## **MASS OF PLANK :** 
 
 ### Volume of plank =  2 * [Length * Breadth * Thickness ] of plank .
 ###               =  2 * [15 * 1 * 0.2 ] cm^3.
@@ -43,7 +44,7 @@
 ###                = [ 6 * 1.31 ]
 ###                = 7.86 gms 
 
-## MASS OF 2 SMALL PLANKS : 
+## **MASS OF 2 SMALL PLANKS :** 
 
 ### Volume of 2 small planks = 2 * [ Length * Breadth * Thickness ] of small planks.
 ###                       = 2 * [ 11 * 0.5 * 0.2 ]cm^3 .
@@ -53,7 +54,7 @@
 ###                      = [ 2.2 * 1.18 ]cm^3 * gms/cm^-3.
 ###                      = 2.596 gms. 
 
-## MASS OF SHAFT : 
+## **MASS OF SHAFT :** 
 
 ### Volume of shaft = [ Length * Pi * ( Radius )^2 ) + ( Length * Breadth )].
 ###                = [ ( 30 * 3.14 * (1.25)^2 ) + ( 21 * 3 ) ].
