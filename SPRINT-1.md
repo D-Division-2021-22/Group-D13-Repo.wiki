@@ -1,5 +1,3 @@
-# SPRINT 1
-
 ## 3D MODELLING:
 
 |<IMG src="https://user-images.githubusercontent.com/105409939/182123970-22827248-3380-4cab-971f-70d4dec3ed36.jpg" height=500 width=500>|
