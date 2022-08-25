@@ -64,17 +64,17 @@
 ## **MASS OF SLANT :** 
 
 ### Volume of slant = 4 * [ Length * Breadth * Thickness ] of slant.
-###                       = 4 * [ 6 * 4 * 0.2 ]cm^3 .
-###                       = 96  cm^3.
+###                       = 4 * [ 6 * 4 * 0.4 ]cm^3 .
+###                       =  38.4  cm^3.
 ### Density of small planks =0.42 gms/cm^-3.
 ### Mass of slant = [ Volume * Density ] of slant .
-###                      = [ 96 * 0.42 ]cm^3 * gms/cm^-3.
-###                      =  40.32 gms. 
+###                      = [ 38.4 * 0.42 ]cm^3 * gms/cm^-3.
+###                      =  16.13 gms. 
 
 ### TOTAL MASS MODEL  =[ Mass of box + Mass of container + Mass of 2 small boxes + Mass of plank + Mass of 2 small planks + Mass of shaft + Mass of slant ].
-###          = [ 247.8 + 70.8  + 79.29 + 212.4 + 17 + 197.28  + 40.32 ]gms.
-###          =  846.89  gms. 
-###          = 0.847 kgs
+###          = [ 247.8 + 70.8  + 79.29 + 212.4 + 17 + 197.28  + 16.13 ]gms.
+###          =  840.7  gms. 
+###          = 0.840 kgs
 
 ### Mass = [ Mass of 2 small planks + Mass of container + Mass of jalmuri ].
 ###      = [ 17 + 70.8 + 500 ]
