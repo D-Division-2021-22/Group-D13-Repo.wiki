@@ -19,7 +19,7 @@
 ###                    = 67.2 cm^3
 ### Density of small boxes = 1.18 gm/cm^-3.
 ### Mass of small boxes  = [volume * Density ] of small boxes .
-###                       = [ 67.6 * 1.18 ] cm^3 * gms/cm^-3.
+###                       = [ 67.2 * 1.18 ] cm^3 * gms/cm^-3.
 ###                       = 79.296 gms.
 
 ## **MASS OF ROTATING CONTAINER :** 
